@@ -1,6 +1,8 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "MyPlay",
+  "packageName": "com.myplay.musicplayer",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "file_manager"
+  ]
 }
